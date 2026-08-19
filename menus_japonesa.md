@@ -12,3 +12,7 @@ La cocina japonesa se caracteriza por preparaciones cuidadosas, arroz, pescados,
 - Té verde
 - Agua
 - Limonada
+
+## Consejos
+- Utilizar ingredientes frescos.
+- Cuidar la presentación de los platos.
