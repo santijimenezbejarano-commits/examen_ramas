@@ -6,3 +6,8 @@ La cocina mexicana combina maíz, frijoles, chiles, carnes y diferentes especias
 - Tacos
 - Enchiladas
 - Pozole
+
+## Bebidas Recomendadas
+- Agua de horchata
+- Agua de jamaica
+- Chocolate caliente
