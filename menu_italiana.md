@@ -5,3 +5,7 @@ La cocina italiana destaca por sus ingredientes frescos, sabores tradicionales y
 - *Pizza Margarita*
 - *Pasta Carbonara*
 - *Risotto al Funghi*
+## Bebidas Recomendadas
+- Agua con gas.
+- Limonada.
+- Jugo de frutas.
